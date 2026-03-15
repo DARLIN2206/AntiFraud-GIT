@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AntiFraud Client Register</string>
+    <string name="titulo_bienvenida">AntiFraud Client Register</string>
+    <string name="descripcion_app">Sistema de administración local de clientes que consumen microservicios de antifraude.</string>
+    <string name="btn_comenzar">Comenzar</string>
+    <string name="btn_guardar">Guardar Cliente</string>
+    <string name="btn_ver_clientes">Ver Clientes Registrados</string>
+    <string name="titulo_registro">Registrar Nuevo Cliente</string>
+    <string name="titulo_lista">Clientes Registrados</string>
+</resources>

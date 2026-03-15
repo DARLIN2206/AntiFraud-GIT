@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Pantalla 3: Lista de clientes registrados.
+    Tema: negro con fucsia neón.
+    Incluye botón de retroceso en el encabezado.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Fondo: foto tigre blanco -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/tiger_bg"
+        android:scaleType="centerCrop"
+        android:contentDescription="Fondo tigre blanco" />
+
+    <!-- Capa oscura 70% negro -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#B3000000" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@android:color/transparent">
+
+    <!-- Encabezado oscuro con borde fucsia inferior -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#0D0D0D"
+        android:paddingTop="16dp"
+        android:paddingBottom="16dp"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp">
+
+        <!-- Fila: botón Regresar + Título centrado -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="6dp">
+
+            <!-- Botón regresar -->
+            <Button
+                android:id="@+id/btnRegresar"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="← Volver"
+                android:textSize="13sp"
+                android:textColor="#000000"
+                android:backgroundTint="#FF00FF"
+                android:paddingStart="12dp"
+                android:paddingEnd="12dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp" />
+
+            <!-- Título centrado en el espacio restante -->
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Clientes Registrados"
+                android:textSize="20sp"
+                android:textColor="#FF00FF"
+                android:textStyle="bold"
+                android:gravity="center" />
+
+            <!-- Espacio de equilibrio visual -->
+            <Space
+                android:layout_width="80dp"
+                android:layout_height="wrap_content" />
+
+        </LinearLayout>
+
+        <!-- Subtítulo (cambia según el modo: VER o MODIFICAR) -->
+        <TextView
+            android:id="@+id/tvSubtituloCabecera"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Microservicios antifraude activos"
+            android:textSize="12sp"
+            android:textColor="#CC66CC"
+            android:gravity="center" />
+
+        <!-- Línea decorativa fucsia -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="2dp"
+            android:background="#FF00FF"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+
+    <!-- Lista de clientes -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerViewClientes"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp"
+        android:clipToPadding="false" />
+
+    </LinearLayout>
+</FrameLayout>

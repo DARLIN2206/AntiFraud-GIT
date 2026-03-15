@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Mascota tierna "AntiFraud Chan".
+    Personaje chibi con estética negra/fucsia neón.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="300dp"
+    android:viewportWidth="200"
+    android:viewportHeight="300">
+
+    <!-- ══════════════════════════════════════════
+         CUERPO (detrás de todo lo demás)
+         ══════════════════════════════════════════ -->
+    <path
+        android:fillColor="#CC00CC"
+        android:strokeColor="#FF00FF"
+        android:strokeWidth="2"
+        android:pathData="M64,155 C55,180 57,225 64,248 L136,248 C143,225 145,180 136,155 Z" />
+
+    <!-- Detalle cuello V (sobre cuerpo, debajo de cabeza) -->
+    <path
+        android:strokeColor="#FF80FF"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:pathData="M88,158 L100,178 L112,158" />
+
+    <!-- ══════════════════════════════════════════
+         BRAZOS (trazo grueso, fondo antes de cabeza)
+         ══════════════════════════════════════════ -->
+    <!-- Brazo izquierdo -->
+    <path
+        android:strokeColor="#FF99FF"
+        android:strokeWidth="13"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:pathData="M67,182 C45,192 34,215 40,238" />
+
+    <!-- Brazo derecho -->
+    <path
+        android:strokeColor="#FF99FF"
+        android:strokeWidth="13"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:pathData="M133,182 C155,192 166,215 160,238" />
+
+    <!-- ══════════════════════════════════════════
+         PIERNAS
+         ══════════════════════════════════════════ -->
+    <!-- Pierna izquierda -->
+    <path
+        android:strokeColor="#FF99FF"
+        android:strokeWidth="14"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:pathData="M85,246 L82,278" />
+
+    <!-- Pierna derecha -->
+    <path
+        android:strokeColor="#FF99FF"
+        android:strokeWidth="14"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:pathData="M115,246 L118,278" />
+
+    <!-- ══════════════════════════════════════════
+         CABELLO (detrás de la cara)
+         ══════════════════════════════════════════ -->
+    <path
+        android:fillColor="#1A001A"
+        android:strokeColor="#330033"
+        android:strokeWidth="1"
+        android:pathData="M32,90 C32,52 62,22 100,22 C138,22 168,52 168,90
+                          C155,55 130,40 100,40 C70,40 45,55 32,90 Z" />
+
+    <!-- ══════════════════════════════════════════
+         CARA / CABEZA (encima del cabello)
+         ══════════════════════════════════════════ -->
+    <path
+        android:fillColor="#FF99FF"
+        android:strokeColor="#FF66FF"
+        android:strokeWidth="2"
+        android:pathData="M100,22 C138,22 168,52 168,90 C168,128 138,158 100,158
+                          C62,158 32,128 32,90 C32,52 62,22 100,22 Z" />
+
+    <!-- ══════════════════════════════════════════
+         OJO IZQUIERDO
+         ══════════════════════════════════════════ -->
+    <!-- Blanco ojo izq -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,88 C60,72 84,70 84,88 C84,104 60,106 60,88 Z" />
+
+    <!-- Pupila ojo izq -->
+    <path
+        android:fillColor="#1A001A"
+        android:pathData="M64,90 C64,80 80,78 80,90 C80,100 64,102 64,90 Z" />
+
+    <!-- Brillo ojo izq -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M65,81 C65,77 71,76 71,81 C71,85 65,85 65,81 Z" />
+
+    <!-- ══════════════════════════════════════════
+         OJO DERECHO
+         ══════════════════════════════════════════ -->
+    <!-- Blanco ojo der -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M116,88 C116,72 140,70 140,88 C140,104 116,106 116,88 Z" />
+
+    <!-- Pupila ojo der -->
+    <path
+        android:fillColor="#1A001A"
+        android:pathData="M120,90 C120,80 136,78 136,90 C136,100 120,102 120,90 Z" />
+
+    <!-- Brillo ojo der -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M121,81 C121,77 127,76 127,81 C127,85 121,85 121,81 Z" />
+
+    <!-- ══════════════════════════════════════════
+         NARIZ, SONRISA, COLORETES
+         ══════════════════════════════════════════ -->
+    <!-- Nariz (puntito) -->
+    <path
+        android:fillColor="#CC66CC"
+        android:pathData="M97,116 C97,112 103,112 103,116 C103,120 97,120 97,116 Z" />
+
+    <!-- Sonrisa -->
+    <path
+        android:strokeColor="#990099"
+        android:strokeWidth="3.5"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:pathData="M78,132 Q100,152 122,132" />
+
+    <!-- Colorete izquierdo (rosa fucsia translúcido) -->
+    <path
+        android:fillColor="#FF69B4"
+        android:fillAlpha="0.55"
+        android:pathData="M38,115 C38,106 62,104 62,115 C62,124 38,126 38,115 Z" />
+
+    <!-- Colorete derecho -->
+    <path
+        android:fillColor="#FF69B4"
+        android:fillAlpha="0.55"
+        android:pathData="M138,115 C138,106 162,104 162,115 C162,124 138,126 138,115 Z" />
+
+    <!-- ══════════════════════════════════════════
+         AHOGE (mechón de pelo encima de todo)
+         ══════════════════════════════════════════ -->
+    <path
+        android:strokeColor="#1A001A"
+        android:strokeWidth="6"
+        android:fillColor="#00000000"
+        android:strokeLineCap="round"
+        android:pathData="M100,25 C103,12 116,8 110,24" />
+
+    <!-- ══════════════════════════════════════════
+         MANOS
+         ══════════════════════════════════════════ -->
+    <!-- Mano izquierda -->
+    <path
+        android:fillColor="#FF99FF"
+        android:pathData="M32,236 C30,228 36,234 43,240 C50,244 55,236 48,228 C43,222 33,224 32,236 Z" />
+
+    <!-- Mano derecha -->
+    <path
+        android:fillColor="#FF99FF"
+        android:pathData="M168,236 C170,228 164,234 157,240 C150,244 145,236 152,228 C157,222 167,224 168,236 Z" />
+
+    <!-- ══════════════════════════════════════════
+         ZAPATOS
+         ══════════════════════════════════════════ -->
+    <!-- Zapato izquierdo -->
+    <path
+        android:fillColor="#990099"
+        android:strokeColor="#FF00FF"
+        android:strokeWidth="1"
+        android:pathData="M65,276 C63,268 75,268 84,274 C91,278 84,286 74,284 C65,282 64,280 65,276 Z" />
+
+    <!-- Zapato derecho -->
+    <path
+        android:fillColor="#990099"
+        android:strokeColor="#FF00FF"
+        android:strokeWidth="1"
+        android:pathData="M135,276 C137,268 125,268 116,274 C109,278 116,286 126,284 C135,282 136,280 135,276 Z" />
+
+</vector>

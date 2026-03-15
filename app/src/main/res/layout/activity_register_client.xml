@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Pantalla 2: Registro / edición de cliente.
+    Fondo: foto tigre blanco + capa oscura semitransparente.
+    Tema: negro con fucsia neón.
+-->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Capa 1: fotografía de fondo (tigre blanco) -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/tiger_bg"
+        android:scaleType="centerCrop"
+        android:contentDescription="Fondo tigre blanco" />
+
+    <!-- Capa 2: oscurecimiento para legibilidad (70 % negro) -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#B3000000" />
+
+    <!-- Capa 3: contenido desplazable -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@android:color/transparent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Botón volver al menú principal -->
+        <Button
+            android:id="@+id/btnVolver"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← Volver"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:backgroundTint="#3D0040"
+            android:textColor="#FF00FF"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="8dp"
+            android:paddingBottom="8dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Encabezado de pantalla -->
+        <TextView
+            android:id="@+id/tvTituloFormulario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Registrar Nuevo Cliente"
+            android:textSize="22sp"
+            android:textColor="#FF00FF"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginBottom="8dp" />
+
+        <View
+            android:layout_width="60dp"
+            android:layout_height="3dp"
+            android:background="#FF00FF"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Campo: Nombre del cliente -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre del Cliente *"
+            android:textColor="#FF00FF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etNombreCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: Banco Nacional S.A."
+            android:textColorHint="#663366"
+            android:textColor="#FFFFFF"
+            android:inputType="textPersonName"
+            android:maxLines="1"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:background="@drawable/bg_edittext" />
+
+        <!-- Campo: Usuario -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Usuario *"
+            android:textColor="#FF00FF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etUsuario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: admin_banco"
+            android:textColorHint="#663366"
+            android:textColor="#FFFFFF"
+            android:inputType="textNoSuggestions"
+            android:maxLines="1"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:background="@drawable/bg_edittext" />
+
+        <!-- Campo: Contraseña -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Contraseña * (mínimo 6 caracteres)"
+            android:textColor="#FF00FF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etContrasena"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ingresa la contraseña"
+            android:textColorHint="#663366"
+            android:textColor="#FFFFFF"
+            android:inputType="textPassword"
+            android:maxLines="1"
+            android:layout_marginBottom="6dp"
+            android:padding="12dp"
+            android:background="@drawable/bg_edittext" />
+
+        <!-- Botón: generar contraseña segura aleatoria -->
+        <Button
+            android:id="@+id/btnSugerirContrasena"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Sugerir contraseña segura"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:backgroundTint="#3D0040"
+            android:textColor="#FF00FF"
+            android:paddingTop="10dp"
+            android:paddingBottom="10dp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- Muestra la contraseña generada como referencia (copiable) -->
+        <TextView
+            android:id="@+id/tvContrasenaGenerada"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#CC99CC"
+            android:textSize="12sp"
+            android:textStyle="italic"
+            android:lineSpacingExtra="3dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Campo: URL del microservicio -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="URL del Microservicio *"
+            android:textColor="#FF00FF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <EditText
+            android:id="@+id/etUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Ej: https://api.banco.com/antifraud"
+            android:textColorHint="#663366"
+            android:textColor="#FFFFFF"
+            android:inputType="textUri"
+            android:maxLines="1"
+            android:layout_marginBottom="16dp"
+            android:padding="12dp"
+            android:background="@drawable/bg_edittext" />
+
+        <!-- Campo: Tipo de microservicio (Spinner) -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Tipo de Microservicio Antifraude *"
+            android:textColor="#FF00FF"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="4dp" />
+
+        <Spinner
+            android:id="@+id/spinnerTipo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="32dp"
+            android:padding="8dp"
+            android:background="@drawable/bg_edittext"
+            android:popupBackground="#1A001A" />
+
+        <!-- Botón: Guardar cliente -->
+        <Button
+            android:id="@+id/btnGuardar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Guardar Cliente"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="#FF00FF"
+            android:textColor="#000000"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Botón: Ver clientes registrados -->
+        <Button
+            android:id="@+id/btnVerClientes"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ver Clientes Registrados"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:backgroundTint="#CC00CC"
+            android:textColor="#000000"
+            android:paddingTop="14dp"
+            android:paddingBottom="14dp"
+            android:layout_marginBottom="8dp" />
+
+    </LinearLayout>
+    </ScrollView>
+</FrameLayout>

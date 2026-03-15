@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pantalla 1: Bienvenida. Tema negro con fucsia neón -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="32dp"
+    android:background="#000000">
+
+    <!-- Ícono de la aplicación -->
+    <ImageView
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:src="@mipmap/ic_launcher"
+        android:contentDescription="Logo AntiFraud"
+        android:layout_marginBottom="28dp" />
+
+    <!-- Título principal en fucsia neón -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AntiFraud Client Register"
+        android:textSize="26sp"
+        android:textColor="#FF00FF"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Línea separadora fucsia -->
+    <View
+        android:layout_width="60dp"
+        android:layout_height="3dp"
+        android:background="#FF00FF"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Descripción de la app -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sistema de administración local de clientes que consumen microservicios de antifraude.\n\nRegistra, gestiona y consulta credenciales de conexión de forma segura y organizada."
+        android:textSize="14sp"
+        android:textColor="#CC99CC"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:layout_marginBottom="48dp" />
+
+    <!-- Botón Comenzar: fucsia neón con texto negro -->
+    <Button
+        android:id="@+id/btnComenzar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Comenzar"
+        android:textSize="16sp"
+        android:backgroundTint="#FF00FF"
+        android:textColor="#000000"
+        android:textStyle="bold"
+        android:paddingTop="14dp"
+        android:paddingBottom="14dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp" />
+
+</LinearLayout>

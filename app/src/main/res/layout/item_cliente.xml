@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Tarjeta de cada cliente en el RecyclerView.
+    Tema: negro con fucsia neón.
+    La contraseña NO se muestra por seguridad.
+-->
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="10dp"
+    app:cardElevation="6dp"
+    app:cardBackgroundColor="#1A001A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Nombre del cliente en fucsia neón -->
+        <TextView
+            android:id="@+id/tvNombreCliente"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="#FF00FF"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Separador fucsia -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#660066"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Usuario -->
+        <TextView
+            android:id="@+id/tvUsuario"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="14sp"
+            android:textColor="#FFFFFF"
+            android:drawablePadding="6dp"
+            android:layout_marginBottom="4dp" />
+
+        <!-- URL del microservicio -->
+        <TextView
+            android:id="@+id/tvUrl"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="13sp"
+            android:textColor="#CC99CC"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Tipo de microservicio: etiqueta fucsia -->
+        <TextView
+            android:id="@+id/tvTipo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="12sp"
+            android:textColor="#FF00FF"
+            android:textStyle="italic"
+            android:background="#3D0040"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>
